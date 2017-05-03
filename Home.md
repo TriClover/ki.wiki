@@ -26,6 +26,7 @@ Supported log destinations:
 * syslog
 * php (follows php.ini)
 * sapi (webserver)
+
 Formats (not all formats apply to all destinations):
 * plain
 * html
