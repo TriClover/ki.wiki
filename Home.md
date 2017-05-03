@@ -1,0 +1,25 @@
+# ki framework for PHP
+The non-intrusive framework. Not to be confused with other frameworks by the same name for different languages.
+
+## Purpose
+To provide a full set of common functionality needed for full-scale secure web applications, eliminating boilerplate, without dictating your app's structure or conventions.
+
+## Features
+### Database connection management
+Easy support for multiple databases
+### Email control
+Sitewide configuration for mail: enable/disable, log, archive, recipient whitelist, non-production environment indicator.
+### Site installer
+Installs both the framework itself and your site, for fast deploys whether it is to your dev environment or an end users' server.
+### Logging
+Can log temporal information with the usual numeric log levels that get compared to a threshold, as well as having separate log channels for information with special uses or retention requirements.
+Supported log destinations: file, user (browser), email, database table, syslog, php (follows php.ini), sapi (webserver)
+Formats (not all formats apply to all destinations): plain, html, json
+### Generic widgets
+DataTable - instant editor for database tables with automatic validation. Highly configurable access and display.
+
+## Dependencies
+* JQuery
+* JQueryUI
+* PHPMailer
+* Webshims
