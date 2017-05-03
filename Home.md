@@ -32,7 +32,7 @@ Formats (not all formats apply to all destinations):
 * html
 * json
 ### Generic widgets
-DataTable - instant editor for database tables with automatic validation. Highly configurable access and display.
+DataTable - instant editor for database tables with automatic validation. Highly customizable access and display.
 ### Optimal caching strategy
 HTML is never cached; static resources are set to cache forever but are linked using a URL parameter based on the filesystem last-modified time. Thus browsers will cache your static resources until you modify them, rather than for a set time.
 ## Dependencies
