@@ -16,6 +16,9 @@ Sitewide configuration for mail:
 * non-production environment indicator
 ### Site installer
 Installs both the framework itself and your site, for fast deploys whether it is to your dev environment or an end users' server.
+* check php extensions/config
+* install config file 
+* install schema
 ### Logging
 Can log temporal information with the usual numeric log levels that get compared to a threshold, as well as having separate log channels for information with special uses or retention requirements.  
 Supported log destinations:
