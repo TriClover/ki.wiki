@@ -43,3 +43,6 @@ HTML is never cached; static resources are set to cache forever but are linked u
 * JQueryUI
 * PHPMailer
 * Webshims
+## System requirements
+* Apache
+* MySQL
