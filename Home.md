@@ -46,3 +46,5 @@ HTML is never cached; static resources are set to cache forever but are linked u
 ## System requirements
 * Apache
 * MySQL
+* PHP 7
+* MariaDB 10.0.12
