@@ -5,6 +5,8 @@ The non-intrusive framework. Not to be confused with other frameworks by the sam
 To provide a full set of common functionality needed for full-scale secure web applications, eliminating boilerplate, without dictating your app's structure or conventions.
 
 ## Features
+### Authentication and authorization system
+One-liner checks, processes, and loads everything you need to determine levels of access
 ### Database connection management
 Easy support for multiple databases
 ### Email control
