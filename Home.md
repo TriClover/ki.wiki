@@ -10,6 +10,7 @@ One-liner checks, processes, and loads everything you need to determine levels o
 * No-redirects login from any page
 * Self-serve password reset and username recovery
 * Self-serve account registration
+* Group-based permissions
 * Mandatory email address validation
 * Nonce management with configurable security requirements for email validation, anti-CSRF, and more
 ### Database connection management
