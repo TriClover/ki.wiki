@@ -11,7 +11,7 @@ One-liner checks, processes, and loads everything you need to determine levels o
 * Self-serve password reset and username recovery
 * Self-serve account registration
 * Mandatory email address validation
-* Nonce management with configurable security requirements
+* Nonce management with configurable security requirements for email validation, anti-CSRF, and more
 ### Database connection management
 Easy support for multiple databases
 ### Email control
