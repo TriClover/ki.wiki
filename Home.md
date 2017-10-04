@@ -2,11 +2,16 @@
 The non-intrusive framework. Not to be confused with other frameworks by the same name for different languages.
 
 ## Purpose
-To provide a full set of common functionality needed for full-scale secure web applications, eliminating boilerplate, without dictating your app's structure or conventions.
+To provide a full set of common functionality needed for full-scale secure web applications, eliminating boilerplate, without dictating your app's structure or internal conventions.
 
 ## Features
 ### Authentication and authorization system
-One-liner checks, processes, and loads everything you need to determine levels of access
+One-liner checks, processes, and loads everything you need to determine levels of access. Includes these features:
+* No-redirects login from any page
+* Self-serve password reset and username recovery
+* Self-serve account registration
+* Mandatory email address validation
+* Nonce management with configurable security requirements
 ### Database connection management
 Easy support for multiple databases
 ### Email control
