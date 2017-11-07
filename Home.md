@@ -24,9 +24,12 @@ Sitewide configuration for mail:
 * non-production environment indicator
 ### Site installer
 Installs both the framework itself and your site, for fast deploys whether it is to your dev environment or an end users' server.
-* check php extensions/config
+* check php extensions/config and other required system packages
 * install config file 
 * install schema
+* manage "root" application user
+#### Schema versioning
+* mysqldbcompare-based solution for incremental updates, both for the framework and your site
 ### Logging
 Can log temporal information with the usual numeric log levels that get compared to a threshold, as well as having separate log channels for information with special uses or retention requirements.  
 Supported log destinations:
@@ -43,12 +46,12 @@ Formats (not all formats apply to all destinations):
 * html
 * json
 ### Generic widgets
-All widgets work without javascript, but some javascript is used for progressive enhencement or supporting old browsers.
+All widgets work without javascript, but some javascript is used for progressive enhancement or supporting old browsers.
 * DataTable - instant editor for database tables with automatic validation. Highly customizable access and display.
 * Tabber - Tab view
 * Menu - dropdown menu for links and/or POST buttons, opens with both hover (for desktop) and on click (for mobile).
 ### Is part of an optimal caching strategy
-HTML is never cached; static resources are set to cache forever but are linked using a URL parameter based on the filesystem last-modified time. Thus browsers will cache your static resources until you modify them, rather than for a set time. To complete this system, follow the server configuration in the starter project [starter-centos7-php](https://github.com/TriClover/starter-centos7-php)
+HTML is never cached; static resources are set to cache forever but are linked using a URL parameter based on the filesystem last-modified time. Thus browsers will cache your static resources until you modify them, rather than for a set time. To complete this system, use the server configuration in the starter project [starter-centos7-php](https://github.com/TriClover/starter-centos7-php)
 ## Interop
 * PSR-4 Autoloading
 ## Dependencies
