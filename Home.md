@@ -25,11 +25,22 @@ Sitewide configuration for mail:
 ### Site installer
 Installs both the framework itself and your site, for fast deploys whether it is to your dev environment or an end users' server.
 * check php extensions/config and other required system packages
-* install config file 
-* install schema
 * manage "root" application user
+* install config file
+* install schema and base DB data
+* install static resources
+
+Setup invocation allows the application to specify different config defaults than the framework's built in defaults.
 #### Schema versioning
 * mysqldbcompare-based solution for incremental updates, both for the framework and your site
+
+### Environment control
+* Non-production environment indicators for both the browser and email content
+* Files with per-environment content are not directly versioned and only have templates in the repo.
+
+### Multi-site control
+Multiple distinct products in the same environment can use one copy of the framework, initializing it with distinct site IDs thereby keeping their configs and schemas separate yet centrally managed. They can also choose to use the same site ID for integration purposes, e.g. a main site and a third party forum app sharing authentication, having one unified login system without the need for SSO or other authentication API work.
+
 ### Logging
 Can log temporal information with the usual numeric log levels that get compared to a threshold, as well as having separate log channels for information with special uses or retention requirements.  
 Supported log destinations:
