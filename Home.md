@@ -58,20 +58,30 @@ Formats (not all formats apply to all destinations):
 * json
 ### Generic widgets
 All widgets work without javascript, but some javascript is used for progressive enhancement or supporting old browsers.
-* DataTable - instant editor for database tables with automatic validation. Highly customizable access and display.
+* DataTable - instant editor for database tables with automatic validation. Highly customizable access and display. Multi format file export.
 * Tabber - Tab view
 * Menu - dropdown menu for links and/or POST buttons, opens with both hover (for desktop) and on click (for mobile).
 ### Is part of an optimal caching strategy
 HTML is never cached; static resources are set to cache forever but are linked using a URL parameter based on the filesystem last-modified time. Thus browsers will cache your static resources until you modify them, rather than for a set time. To complete this system, use the server configuration in the starter project [starter-centos7-php](https://github.com/TriClover/starter-centos7-php)
 ## Interop
 * PSR-4 Autoloading
-## Dependencies
+## Internally handled dependencies
 * JQuery
 * JQueryUI
 * PHPMailer
 * Webshims
+* albertofem/rsync-lib
+* phpoffice/phpspreadsheet
+* mpdf/mpdf
 ## System requirements
 * Apache
 * PHP 7
 * MariaDB 10.0.12
 * mysql-utilities 1.6.5
+* php-json
+* php-mysqli
+* php-mbstring
+## Optional Dependencies for file export features
+* php-zip
+* php-xml
+* php-gd
